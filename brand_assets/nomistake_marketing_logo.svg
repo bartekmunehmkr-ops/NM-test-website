@@ -1,0 +1,16 @@
+<svg width="340" height="130" viewBox="0 0 340 130" xmlns="http://www.w3.org/2000/svg">
+  <title>Nomistake Marketing Logo</title>
+  <desc>Official logo for Nomistake Marketing</desc>
+
+  <!-- Background pill -->
+  <rect x="0" y="0" width="340" height="130" rx="14" fill="#0F0D12"/>
+
+  <!-- Green left bar -->
+  <rect x="18" y="18" width="5" height="94" rx="2.5" fill="#5BFD3F"/>
+
+  <!-- NOMISTAKE -->
+  <text x="38" y="62" font-family="Arial Black, Arial, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF" letter-spacing="-1">NO<tspan fill="#5BFD3F">MISTAKE</tspan></text>
+
+  <!-- MARKETING -->
+  <text x="38" y="100" font-family="Arial Black, Arial, sans-serif" font-size="30" font-weight="900" fill="#FFFFFF" letter-spacing="-1">MARKETING</text>
+</svg>
